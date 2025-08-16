@@ -1,0 +1,64 @@
+Task 7 :Identify and Remove Suspicious Browser Extensions
+
+TOOLS USED:
+
+Operating System: Windows 10 Browser: Firefox (latest version) Browser
+Extension/Add-ons Manager Extension Added: Wappalyzer (for website
+technology detection)
+
+TASKS COMPLETED & ACTIONS TAKEN:
+
+1.  Open Extensions Manager: Opened Firefox. Navigated to Menu → Add-ons
+    and Themes → Extensions.
+
+2.  Review Installed Extensions: Checked the list of installed
+    extensions. Installed Wappalyzer from the official Firefox Add-ons
+    store.
+
+3.  Check Permissions and Reviews: For each extension, reviewed
+    permissions requested. Verified Wappalyzer permissions (needed to
+    analyze website headers and technologies). Checked reviews and
+    developer details for trustworthiness.
+
+4.  Identify Unused or Suspicious Extensions: Marked extensions no
+    longer in use. Flagged those requesting excessive permissions.
+
+5.  Remove Extensions: Removed unnecessary or suspicious extensions
+    using the Remove button.
+
+6.  Restart Browser: Restarted Firefox to apply changes. Verified
+    extensions list after restart.
+
+7.  Research on Malicious Extensions: Malicious browser extensions can:
+
+-   Track browsing history and steal sensitive data.
+-   Inject ads or redirect websites.
+-   Capture login credentials and cookies.
+-   Degrade browser performance and stability.
+
+8.  Use Wappalyzer for Technology Detection: Opened various websites
+    while Wappalyzer was enabled. Verified detected technologies:
+
+-   CMS (WordPress, Drupal)
+-   Frameworks (React, Angular)
+-   Analytics tools
+-   Web servers Observed how Wappalyzer supports web application
+    reconnaissance in security testing.
+
+9.  Document Steps and Removed Extensions: Recorded all steps as above.
+    Removed suspicious/unneeded extensions. Retained Wappalyzer as a
+    trusted security research tool.
+
+SUMMARY: EXTENSION SECURITY BENEFITS AND LIMITATIONS
+
+Benefits of Extension Review: - Improves browser performance. - Reduces
+attack surface from third-party extensions. - Keeps only trusted,
+well-reviewed extensions active. - Enhances privacy by removing
+trackers. - Wappalyzer adds value in cybersecurity analysis by detecting
+website technologies.
+
+Limitations: - Some useful extensions require advanced permissions that
+may appear risky. - Regular monitoring needed, since updates may change
+extension behavior. - Dependence on browser store security (not all
+threats caught). - Wappalyzer requires internet access and limited read
+access to websites, which demands user trust.
